@@ -1,4 +1,4 @@
-10868f1064523bb12339250bdcb6d9c8 *DESCRIPTION
+18b44fdcfafb40481d890a8d5ca57425 *DESCRIPTION
 136efbf71b5edb543cbe6f7d3542fe07 *LICENSE
 7a23fc9f74a896390671b6b8088e6332 *NAMESPACE
 7f0eedf660549762e575f602e404e9df *NEWS.md
@@ -23,7 +23,7 @@ e2e25a54cb90a3bf9bb353a89870cb0c *R/doubleLogistics_R.R
 6ac82b257182b83c80a63f033cfd79c0 *R/doubleLogistics_cpp.R
 bf080bf6f3d7d7ad659cdc5f50f5152c *R/doubleLogistics_fitting.R
 2525ef8c037a8988ce36336158991a55 *R/f_goal.R
-31174920122bbee7e3d491ccf15b8c4a *R/findpeaks.R
+c615530ccce4a967aad8bfda17cc7064 *R/findpeaks.R
 a197a2c13df581381c9c73739e4e6410 *R/get_GOF.R
 08eb9a90db41d466e1f86bb8c0fcd251 *R/get_fitting.R
 9fdd76117103ea23c40708feb051d4af *R/get_param.R
@@ -61,17 +61,17 @@ e8b391185c705b9f8bab70793f90f349 *R/tools.R
 92c39ff859e4c31642c667a4538458db *R/tools_plyr.R
 4bf8ee52bdd8994e09d68d130e849689 *R/wFUN.R
 cca56639c77bb1bb2f3ea3e93c318bca *README.md
-cb3b20077bebc5da31fc1b46c657c0ff *build/partial.rdb
-a50a372db1e0141ffe48fe93b5e3066c *build/vignette.rds
+d54042561b90aafd8a9a202ea63e1e4b *build/partial.rdb
+d2d99df305c1a01fabb28cd45177078d *build/vignette.rds
 6c68f2d61708344e6ced50881ef8d233 *data/CA_NS6.rda
 4b775635497ae160e50ae718f534404e *data/MOD13A1.rda
 baa8d2383e4dc3debd8301a21874e58c *data/input_single.rda
 b90b95796fbaeec9840b359b5c8384a7 *inst/doc/phenofit-procedures.R
 bcb126f04542a06aeb137262d7675649 *inst/doc/phenofit-procedures.Rmd
-563929c7c97db8fd89943e2e7dc4543e *inst/doc/phenofit-procedures.html
+05c786bbced8465b2938e4959ade3bd5 *inst/doc/phenofit-procedures.html
 d024358f1a706a1ab1bc2eeccb4f4648 *inst/doc/phenofit_CA-NS6.R
 918896d715fe31c5a7db8ae0a3d0dc62 *inst/doc/phenofit_CA-NS6.Rmd
-512d499fb908921b0129ca2c94dea379 *inst/doc/phenofit_CA-NS6.html
+1fed20ec6771acc746d788478ec39976 *inst/doc/phenofit_CA-NS6.html
 a05ad7ed759dd470cb9d61e67b71743b *inst/docker.md
 0a8cb45ecaa632a6d6d826b20f6c0e22 *inst/examples/ex-curvefit.R
 975bc27264fe9972a17fd1e86001a309 *inst/examples/ex-curvefits.R
